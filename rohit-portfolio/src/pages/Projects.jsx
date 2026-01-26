@@ -11,19 +11,37 @@ export default function MissionsControl() {
   }, []);
 
   const projects = [
+      {
+  title: "Smart Student Life Assistant",
+  missionCode: "MISSION-001",
+  link: "https://github.com/Rohit-Rathod95/smart-student-assistant",
+  description: "An AI-first mobile assistant for students that converts handwritten notes into structured study material, intelligently parses timetables, auto-plans daily schedules, and tracks execution using Gemini AI and on-device OCR.",
+  status: "done",
+  techStack: [
+    "Expo React Native",
+    "TypeScript",
+    "Google ML Kit",
+    "Gemini 2.5 Flash",
+    "Firebase Authentication",
+    "AsyncStorage",
+    "Expo Router"
+  ],
+  category: "Mobile App",
+  impact: "Personal AI Assistant for Students"
+},
     { 
       title: "UrbanFix",
-      missionCode: "MISSION-001",
+      missionCode: "MISSION-002",
       link: "https://github.com/mitesh-wani/Build.exe_NextGen",
       description: "AI-powered civic issue reporting with AWS Bedrock for fake detection & duplicate filtering",
       status: "done",
       techStack: ["React Native", "Firebase", "AWS Bedrock", "Claude Haiku", "Google Maps"],
-      category: "AI/ML",
+      category: "Mobile App",
       impact: "Smart City Infrastructure"
     },
     { 
       title: "MediTrack",
-      missionCode: "MISSION-002",
+      missionCode: "MISSION-003",
       link: "https://github.com/Rohit-Rathod95/meditrack-ai",
       description: "AI medication adherence platform with behavioral risk scoring & caregiver alerts",
       status: "done",
@@ -33,7 +51,7 @@ export default function MissionsControl() {
     },
     { 
       title: "TrustLens",
-      missionCode: "MISSION-003",
+      missionCode: "MISSION-004",
       link: "https://github.com/Rohit-Rathod95/TrustLens",
       description: "GenAI financial document analyzer using AWS Bedrock for risk scoring & clause detection",
       status: "done",
@@ -43,7 +61,7 @@ export default function MissionsControl() {
     },
     { 
       title: "VidyaVani",
-      missionCode: "MISSION-004",
+      missionCode: "MISSION-005",
       link: "https://github.com/Rohit-Rathod95/VidyaVani",
       description: "Voice-first AI teaching assistant with 9 Indian languages & AWS Polly narration",
       status: "done",
@@ -53,7 +71,7 @@ export default function MissionsControl() {
     },
     { 
       title: "Campus Connect",
-      missionCode: "MISSION-005",
+      missionCode: "MISSION-006",
       link: "https://github.com/Rohit-Rathod95/Campus_Connect",
       description: "Full-stack student accommodation platform with JWT auth & interactive maps",
       status: "done",
@@ -63,7 +81,7 @@ export default function MissionsControl() {
     },
     { 
       title: "QR Attendance System",
-      missionCode: "MISSION-006",
+      missionCode: "MISSION-007",
       link: "https://github.com/Rohit-Rathod95/qr-attendance-system",
       description: "Dynamic time-sensitive QR-based attendance & facility authentication system",
       status: "done",
@@ -73,7 +91,7 @@ export default function MissionsControl() {
     },
     { 
       title: "Doubt Solving Chatbot",
-      missionCode: "MISSION-007",
+      missionCode: "MISSION-008",
       link: "https://github.com/Rohit-Rathod95/Doubt-Solving-ChatBot",
       description: "AI-powered JEE/NEET doubt solver with step-by-step solutions using Google Gemini",
       status: "done",
@@ -83,7 +101,7 @@ export default function MissionsControl() {
     },
     { 
       title: "Document Similarity Checker",
-      missionCode: "MISSION-008",
+      missionCode: "MISSION-009",
       link: "https://github.com/Rohit-Rathod95/Document-checker",
       description: "OCR-based document comparison tool using Tesseract & NLP similarity algorithms",
       status: "done",
@@ -93,7 +111,7 @@ export default function MissionsControl() {
     },
     { 
       title: "StreetServe",
-      missionCode: "MISSION-009",
+      missionCode: "MISSION-010",
       link: "https://github.com/Rohit-Rathod95/StreetServe",
       description: "Real-time pre-ordering platform for street vendors with Firebase & instant alerts",
       status: "progress",
@@ -103,7 +121,7 @@ export default function MissionsControl() {
     },
     { 
       title: "HireFlow-AI",
-      missionCode: "MISSION-010",
+      missionCode: "MISSION-011",
       link: "https://github.com/Rohit-Rathod95/Hireflow-AI",
       description: "AI-powered ATS with resume parsing, explainable matching & AWS-native architecture",
       status: "progress",
@@ -113,7 +131,7 @@ export default function MissionsControl() {
     },
   ];
 
-  const categories = ['all', 'AI/ML', 'EdTech', 'Healthcare', 'FinTech', 'Web App'];
+  const categories = ['all', 'AI/ML', 'EdTech', 'Healthcare', 'FinTech', 'Web App','Mobile App'];
 
   const filteredProjects = projects.filter(project => {
     const matchesFilter = filter === 'all' || project.category === filter;
